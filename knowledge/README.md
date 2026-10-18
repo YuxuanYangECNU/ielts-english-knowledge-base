@@ -23,10 +23,14 @@ This page is the bridge between the home dashboard and individual notes.
 9. [Writing & Argumentation](writing/README.md)
 10. [真题错误分析](test-analysis/README.md) · [听力](test-analysis/listening/README.md) · [阅读](test-analysis/reading/README.md) · [错题词汇](test-analysis/vocabulary.md)
 
-## III · Retention
+## III · Everyday English
 
-11. [Review & Active Recall](review/README.md)
+11. [Daily English · 日常口语](daily-english/README.md) — 从日常聊天中积累少量可直接复用的句子。
+
+## IV · Retention
+
+12. [Review & Active Recall](review/README.md)
 
 ## Connection rule
 
-Each note has one primary home. Cross-skill value is shown through links rather than duplicate copies. Speaking expressions and the user's own refined sentences belong with their topic in **Speaking Topics**.
+Each note has one primary home. Cross-skill value is shown through links rather than duplicate copies. IELTS topic-specific expressions belong in **Speaking Topics**; short expressions from everyday conversations belong in **Daily English**. Use cross-links when useful.
