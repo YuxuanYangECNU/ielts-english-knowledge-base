@@ -43,6 +43,16 @@ hide:
 
     [进入口语 :octicons-arrow-right-24:](knowledge/speaking/README.md)
 
+-   :material-message-text-outline:{ .atlas-card-icon }
+
+    ### Daily English
+
+    <span class="atlas-card-translation">日常口语积累</span>
+
+    每天几句简单英语，从真实聊天中学会自然表达。
+
+    [查看日常短句 :octicons-arrow-right-24:](knowledge/daily-english/README.md)
+
 -   :material-headphones:{ .atlas-card-icon }
 
     ### Listening
