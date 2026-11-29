@@ -31,15 +31,15 @@ Bouchard advertised in newspapers for twins who had been separated at birth.
 
 ### Vocabulary · 生僻词与短语
 
-- **advertise in newspapers**（在报纸上登广告）
-- **take a surprising twist**（出现意外转折）
-- **with the arrival of**（随着……的出现）
-- **identical twins**（同卵双胞胎）
-- **be separated at birth**（出生时被分开）
-- **be reunited as adults**（成年后重聚（reunite 本身不含“成年后”））
-- **over two decades**（在二十年的时间里）
-- **rear apart**（分开抚养）
-- **become known as**（后来被称为）
+- **advertise in newspapers**（在报纸上登广告） <!-- archive-only -->
+- **take a surprising twist**（出现意外转折） <!-- archive-only -->
+- **with the arrival of**（随着……的出现） <!-- archive-only -->
+- **identical twins**（同卵双胞胎） <!-- archive-only -->
+- **be separated at birth**（出生时被分开） <!-- archive-only -->
+- **be reunited as adults**（成年后重聚（reunite 本身不含“成年后”）） <!-- archive-only -->
+- **over two decades**（在二十年的时间里） <!-- archive-only -->
+- **rear apart**（分开抚养） <!-- archive-only -->
+- **become known as**（后来被称为） <!-- archive-only -->
 
 ### Sentence structure · 句子结构
 

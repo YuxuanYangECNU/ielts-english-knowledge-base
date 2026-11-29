@@ -31,18 +31,18 @@ New species of ant are frequently identified by taxonomists.
 
 ### Vocabulary · 生僻词与短语
 
-- **taxonomist**（分类学家）
-- **taxonomy / taxonomic**（分类学／分类学的）
-- **identify a new species**（识别出一个新物种）
-- **frequently**（经常地）
-- **overlook**（忽略；漏看（此处不是“俯瞰”））
-- **in favour of**（优先选择；倾向于）
-- **under study**（正在研究中）
-- **ecologist**（生态学家）
-- **specimen**（标本）
-- **a limited number of**（数量有限的）
-- **thus**（因此；从而）
-- **investigation**（研究；调查）
+- **taxonomist**（分类学家） <!-- archive-only -->
+- **taxonomy / taxonomic**（分类学／分类学的） <!-- archive-only -->
+- **identify a new species**（识别出一个新物种） <!-- archive-only -->
+- **frequently**（经常地） <!-- archive-only -->
+- **overlook**（忽略；漏看（此处不是“俯瞰”）） <!-- archive-only -->
+- **in favour of**（优先选择；倾向于） <!-- archive-only -->
+- **under study**（正在研究中） <!-- archive-only -->
+- **ecologist**（生态学家） <!-- archive-only -->
+- **specimen**（标本） <!-- archive-only -->
+- **a limited number of**（数量有限的） <!-- archive-only -->
+- **thus**（因此；从而） <!-- archive-only -->
+- **investigation**（研究；调查） <!-- archive-only -->
 
 ### Sentence structure · 句子结构
 

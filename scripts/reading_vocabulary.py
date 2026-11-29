@@ -39,6 +39,8 @@ def archived_words(path):
     if not match:
         raise ValueError(f"Missing test and question source in {path}")
     section = text.split("### Vocabulary ·", 1)[1].split("\n### ", 1)[0]
+    # Historical entries stay visible in their original notes. New entries are collected by default.
+    section = "\n".join(line for line in section.splitlines() if "<!-- archive-only -->" not in line)
     for word, meaning in re.findall(r"^- \*\*(.+?)\*\*（(.+)）$", section, re.M):
         yield word, meaning, f"剑雅 {match[1]} · Test {match[2]}", match[3], path, ""
 

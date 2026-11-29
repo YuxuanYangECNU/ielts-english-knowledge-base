@@ -31,15 +31,15 @@ The Spanish introduced Silbo to the islands in the 15th century.
 
 ### Vocabulary · 生僻词与短语
 
-- **origin / origins**（起源；来源）
-- **remain obscure**（仍不明确（obscure 在此不是“偏僻的”））
-- **indigenous**（本土的；原住民的）
-- **be of North African origin**（具有北非血统／来自北非）
-- **whistled language**（哨语）
-- **conquer**（征服）
-- **volcanic islands**（火山岛）
-- **already had**（在参照时间点已经拥有）
-- **introduce A to B**（把 A 引入 B）
+- **origin / origins**（起源；来源） <!-- archive-only -->
+- **remain obscure**（仍不明确（obscure 在此不是“偏僻的”）） <!-- archive-only -->
+- **indigenous**（本土的；原住民的） <!-- archive-only -->
+- **be of North African origin**（具有北非血统／来自北非） <!-- archive-only -->
+- **whistled language**（哨语） <!-- archive-only -->
+- **conquer**（征服） <!-- archive-only -->
+- **volcanic islands**（火山岛） <!-- archive-only -->
+- **already had**（在参照时间点已经拥有） <!-- archive-only -->
+- **introduce A to B**（把 A 引入 B） <!-- archive-only -->
 
 ### Sentence structure · 句子结构
 
