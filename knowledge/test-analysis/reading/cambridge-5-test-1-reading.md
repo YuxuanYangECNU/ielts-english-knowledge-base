@@ -10,6 +10,7 @@
 
 | 单词或短语 | 意思 | 来源 | 对应句子 |
 | --- | --- | --- | --- |
+| not seriously rivalled | 没有真正能与之相匹敌的对手（不等于唯一） | 原文 P6（对应选项 B） | After its publication, his Dictionary was **not seriously rivalled** for over a century. |
 | contemporary texts | 与约翰逊同时代的著作 | 选项 D（对应原文 P6） | The work was immense; filling about eighty large notebooks (and without a library to hand), Johnson wrote the definitions of over 40,000 words, and illustrated their many meanings with some 114,000 quotations drawn from English writing on every subject, from the Elizabethans to **his own time**. |
 | ignore | 忽视，题中指未参考 | 选项 F | It **ignored** work done by previous dictionary writers. |
 | draw on | 借鉴、利用 | 原文 P6（对应选项 F） | Working to a deadline, he had to **draw on** the best of all previous dictionaries, and to make his work one of heroic synthesis. |
