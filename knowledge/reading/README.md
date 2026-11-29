@@ -7,12 +7,8 @@
 ## Index
 
 - [真题错误分析](../test-analysis/reading/README.md) — 选择试卷，查看各篇的做题记录。
-- [生词表 · Reading Vocabulary](#reading-vocabulary) — 按试卷复习生词和同义替换。
+- [生词表 · Reading Vocabulary](vocabulary.md) — 汇总各套阅读真题的生词，可按来源回到原题。
 - [错题集 · Reading Mistakes](mistakes/README.md) — 重做单题，展开查看原文与解析。
-
-## Reading Vocabulary
-
-- [剑雅 5 · Test 1](../test-analysis/reading/cambridge-5-test-1-reading.md#p1-vocabulary) — Passage 1 · Johnson’s Dictionary
 
 ## Note pattern
 

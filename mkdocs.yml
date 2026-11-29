@@ -79,6 +79,7 @@ nav:
       - Accommodation & Renting: knowledge/listening/accommodation-renting.md
   - Reading:
       - knowledge/reading/README.md
+      - 生词表: knowledge/reading/vocabulary.md
       - 错题集:
           - knowledge/reading/mistakes/README.md
           - Artificial intelligence: knowledge/reading/mistakes/004-ai.md

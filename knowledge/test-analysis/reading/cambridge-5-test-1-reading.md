@@ -6,14 +6,27 @@
 
 ### 生词 { #p1-vocabulary }
 
-| Word / phrase | 中文速览 | 来源 | 做题线索 |
-| :--- | :--- | :--- | :--- |
-| **contemporary texts** | 与约翰逊同时代的著作 | Q1–3 · 选项 D | 原文第 17 页的 **his own time** 指约翰逊生活的年代。引文从伊丽莎白时代一直跨到他的时代，文中没有说明同时代著作占多数。读 D 时要留意 **mainly**。 |
+**来源：Q1–3 · 选项 D**
 
-### 同义替换
+| 单词或短语 | 意思 | 对应原文句子 |
+| --- | --- | --- |
+| contemporary texts | 与约翰逊同时代的著作 | P6 · The work was immense; filling about eighty large notebooks (and without a library to hand), Johnson wrote the definitions of over 40,000 words, and illustrated their many meanings with some 114,000 quotations drawn from English writing on every subject, from the Elizabethans to **his own time**. |
 
-| 题目表达 | 原文表达 | 对应含义 |
-| :--- | :--- | :--- |
-| **subtleties of meaning**（Q1–3 · 选项 G） | **shades of meaning**（原文第 17 页） | 两者都指词义的细微差别。**shades** 借用同一颜色有不同深浅的意思，形容词义也有层次。 |
+### Q1–3 · 定位与同义替换
+
+| 选项 | 定位词 | 原文实际表达 | 段落 |
+| --- | --- | --- | --- |
+| A | scholarly words | scholarly words | P2 |
+| B | 200 years | over a century | P6 |
+| C | large number of people | six assistants / single-handed | P4–5 |
+| D | contemporary texts | his own time | P6 |
+| E | time limit | deadline | P6 |
+| F | previous dictionary writers | previous dictionaries | P6 |
+| G | subtleties of meaning | shades of meaning | P6 |
+| H | originality | originality | P6 |
+
+**D**　引文从伊丽莎白时代跨到约翰逊自己的时代。**his own time** 能帮助定位，但原文没有说明同时代著作占多数，判断时还要看选项中的 **mainly**。
+
+**G**　两种表达都指词义的细微差别。这里的 **shades** 借色调的深浅来形容意思的细微变化。
 
 [剑桥出版社样章 · 原文见书页 16–17，题目见书页 18](https://assets.cambridge.org/97805216/77011/excerpt/9780521677011_excerpt.pdf)
