@@ -5,6 +5,8 @@
 | 单词或短语 | 意思 | 试卷来源 |
 | --- | --- | --- |
 | contemporary texts | 与约翰逊同时代的著作 | [剑雅 5 · T1 · Passage 1 · Q1–3 选项 D](../test-analysis/reading/cambridge-5-test-1-reading.md#p1-vocabulary) |
+| ignore | 忽视，题中指未参考 | [剑雅 5 · T1 · Passage 1 · Q1–3 选项 F](../test-analysis/reading/cambridge-5-test-1-reading.md#p1-vocabulary) |
+| draw on | 借鉴、利用 | [剑雅 5 · T1 · Passage 1 · Q1–3 选项 F](../test-analysis/reading/cambridge-5-test-1-reading.md#p1-vocabulary) |
 | launch a field | 开创一个领域 | [剑雅 5 · T3 · Passage 3 · Q32](mistakes/004-ai.md) |
 | coin a term | 创造一个术语（coin 在此作动词，不是“硬币”） | [剑雅 5 · T3 · Passage 3 · Q32](mistakes/004-ai.md) |
 | conference | 会议 | [剑雅 5 · T3 · Passage 3 · Q32](mistakes/004-ai.md) |
