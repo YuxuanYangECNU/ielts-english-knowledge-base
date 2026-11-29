@@ -29,4 +29,4 @@
 
 **G**　两种表达都指词义的细微差别。这里的 **shades** 借色调的深浅来形容意思的细微变化。
 
-[剑桥出版社样章 · 原文见书页 16–17，题目见书页 18](https://assets.cambridge.org/97805216/77011/excerpt/9780521677011_excerpt.pdf)
+[查看所有试卷的生词汇总](../../reading/vocabulary.md) · [剑桥出版社样章 · 原文见书页 16–17，题目见书页 18](https://assets.cambridge.org/97805216/77011/excerpt/9780521677011_excerpt.pdf)
