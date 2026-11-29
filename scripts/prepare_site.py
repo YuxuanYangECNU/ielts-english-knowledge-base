@@ -2,6 +2,8 @@ from pathlib import Path
 import html
 import shutil
 
+from reading_vocabulary import render_reading_vocabulary
+
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / ".site_docs"
 
@@ -113,6 +115,8 @@ def main() -> None:
 
     copy_markdown_tree(ROOT / "knowledge", OUT / "knowledge")
     render_vocab_tracker(OUT / "knowledge" / "vocabulary" / "README.md")
+
+    render_reading_vocabulary(OUT / "knowledge")
 
     # Publish only assets referenced by mkdocs.yml; archived practice code stays in git.
     copy_static_files(ROOT / "web" / "stylesheets", OUT / "stylesheets",

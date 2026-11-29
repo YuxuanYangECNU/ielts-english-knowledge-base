@@ -60,7 +60,7 @@ def on_page_content(content, **kwargs):
     content = re.sub(r'<div class="atlas-topic-index">.*?</div>', style_index, content, flags=re.S)
 
     def label_vocab(match):
-        labels = ("No.", "Word / Phrase", "POS", "Meaning", "Mastery", "Weekly unfamiliar")
+        labels = re.findall(r"<th>([^<]+)</th>", match[0])
         def row(entry):
             cells = iter(labels)
             return re.sub(r"<td([^>]*)>", lambda m: '<td' + m[1] + ' data-label="' + next(cells) + '">', entry[0])

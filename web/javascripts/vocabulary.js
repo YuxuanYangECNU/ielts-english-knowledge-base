@@ -4,9 +4,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const search = document.getElementById("vocab-search");
   const statusFilter = document.getElementById("vocab-status-filter");
   const weekFilter = document.getElementById("vocab-week-filter");
+  const paperFilter = document.getElementById("vocab-paper-filter");
   const reset = document.getElementById("vocab-reset");
   const rows = Array.from(table.querySelectorAll("tbody tr"));
-  const storageKey = "ielts-atlas-vocab-mastery-v1";
+  const storageKey = table.dataset.storageKey || "ielts-atlas-vocab-mastery-v1";
   let saved = {};
   try { saved = JSON.parse(localStorage.getItem(storageKey) || "{}"); } catch (_) { saved = {}; }
   if (!saved || typeof saved !== "object" || Array.isArray(saved)) saved = {};
@@ -29,10 +30,11 @@ document.addEventListener("DOMContentLoaded", () => {
       const select = row.querySelector(".mastery-select");
       const status = select?.value || row.dataset.status || "Learning";
       const week = row.dataset.week || "—";
-      const matchesSearch = !q || Array.from(row.cells).filter(cell => !cell.classList.contains("typing-column")).slice(0, 4).map(cell => cell.textContent).join(" ").toLowerCase().includes(q);
+      const matchesSearch = !q || Array.from(row.cells).filter(cell => !cell.classList.contains("typing-column") && !cell.querySelector("select")).slice(0, 4).map(cell => cell.textContent).join(" ").toLowerCase().includes(q);
       const matchesStatus = wantedStatus === "all" || status === wantedStatus;
       const matchesWeek = wantedWeek === "all" || (wantedWeek === "flagged" && week !== "—") || week.split(",").map(value => value.trim()).includes(wantedWeek);
-      row.hidden = !(matchesSearch && matchesStatus && matchesWeek);
+      const matchesPaper = !paperFilter?.value || Array.from(row.querySelectorAll("[data-paper]")).some(link => link.dataset.paper === paperFilter.value);
+      row.hidden = !(matchesSearch && matchesStatus && matchesWeek && matchesPaper);
       row.dataset.status = status;
       if (!row.hidden) visible += 1;
     });
@@ -50,7 +52,7 @@ document.addEventListener("DOMContentLoaded", () => {
     row.dataset.status = select.value;
     select.addEventListener("change", () => { saved[id] = select.value; persist(); apply(); });
   });
-  [search, statusFilter, weekFilter].forEach((el) => {
+  [search, statusFilter, weekFilter, paperFilter].forEach((el) => {
     if (!el) return;
     el.addEventListener(el.tagName === "INPUT" ? "input" : "change", apply);
   });
@@ -58,6 +60,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (search) search.value = "";
     if (statusFilter) statusFilter.value = "all";
     if (weekFilter) weekFilter.value = "all";
+    if (paperFilter) paperFilter.value = "";
     apply();
   });
   apply();
