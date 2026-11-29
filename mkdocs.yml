@@ -88,7 +88,9 @@ nav:
   - 真题错误分析:
       - knowledge/test-analysis/README.md
       - 听力: knowledge/test-analysis/listening/README.md
-      - 阅读: knowledge/test-analysis/reading/README.md
+      - 阅读:
+          - knowledge/test-analysis/reading/README.md
+          - 剑雅 5 · Test 1: knowledge/test-analysis/reading/cambridge-5-test-1-reading.md
       - 错题词汇: knowledge/test-analysis/vocabulary.md
   - Writing: knowledge/writing/README.md
   - Language:
