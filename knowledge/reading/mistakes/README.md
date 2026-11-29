@@ -16,3 +16,7 @@
 - [2026-08-31 · Research using twins](001-twins.md) — Cambridge IELTS 11 · Test 4 · Passage 1 · Q3
 
 已收录 **4 道已核实错题**，覆盖目前可读取的历史批改记录。重复批改合并，未作答题与作废题不计入。
+
+## 套题词汇复盘
+
+- [剑雅 5 · Test 1 · Passage 1](../../test-analysis/reading/cambridge-5-test-1-reading.md#p1-vocabulary) — Johnson’s Dictionary
