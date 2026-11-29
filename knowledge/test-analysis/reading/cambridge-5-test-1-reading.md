@@ -19,6 +19,12 @@
 | subtlety / subtleties | 细微差别；微妙之处 | 选项 G | It took into account **subtleties** of meaning. |
 | originality | 独创性；原创性 | 选项 H（对应原文 P6） | Its definitions were famous for their **originality**. 原文：He did not expect to achieve complete **originality**. |
 
+#### Q4–7
+
+| 单词或短语 | 意思 | 来源 | 对应句子 |
+| --- | --- | --- | --- |
+| confer | 授予；赋予（confer A on B = bring A to B，给 B 带来 A） | 原文 P8（对应 Q6） | It is the cornerstone of Standard English, an achievement which, in James Boswell's words, '**conferred** stability on the language of his country'. |
+
 ### Q1–3 · 定位与同义替换
 
 | 选项 | 定位词 | 原文实际表达 | 段落 |
