@@ -17,6 +17,7 @@
 | draw on | 借鉴、利用 | 原文 P6（对应选项 F） | Working to a deadline, he had to **draw on** the best of all previous dictionaries, and to make his work one of heroic synthesis. |
 | take into account | 把……考虑进去；顾及 | 选项 G | It **took into account** subtleties of meaning. |
 | subtlety / subtleties | 细微差别；微妙之处 | 选项 G | It took into account **subtleties** of meaning. |
+| originality | 独创性；原创性 | 选项 H（对应原文 P6） | Its definitions were famous for their **originality**. 原文：He did not expect to achieve complete **originality**. |
 
 ### Q1–3 · 定位与同义替换
 
