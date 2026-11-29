@@ -12,7 +12,7 @@
 | --- | --- | --- | --- |
 | not seriously rivalled | 没有真正能与之相匹敌的对手（不等于唯一） | 原文 P6（对应选项 B） | After its publication, his Dictionary was **not seriously rivalled** for over a century. |
 | involved | 参与其中的；people involved = 参与人员 | 选项 C | It was famous because of the large number of people **involved**. |
-| contemporary texts | 与约翰逊同时代的著作 | 选项 D（对应原文 P6） | The work was immense; filling about eighty large notebooks (and without a library to hand), Johnson wrote the definitions of over 40,000 words, and illustrated their many meanings with some 114,000 quotations drawn from English writing on every subject, from the Elizabethans to **his own time**. |
+| contemporary texts | 同时代的著作（此处指约翰逊所处时代，而非现代著作） | 选项 D（对应原文 P6：his own time） | It focused mainly on language from **contemporary texts**. |
 | ignore | 忽视，题中指未参考 | 选项 F | It **ignored** work done by previous dictionary writers. |
 | draw on | 借鉴、利用 | 原文 P6（对应选项 F） | Working to a deadline, he had to **draw on** the best of all previous dictionaries, and to make his work one of heroic synthesis. |
 | take into account | 把……考虑进去；顾及 | 选项 G | It **took into account** subtleties of meaning. |
