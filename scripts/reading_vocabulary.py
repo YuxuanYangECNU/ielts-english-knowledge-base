@@ -7,6 +7,7 @@ import re
 def test_words(path):
     paper = passage = source = anchor = ""
     in_table = False
+    has_row_source = False
     for line in path.read_text(encoding="utf-8").splitlines():
         if line.startswith("# "):
             paper = line[2:].removesuffix(" · Reading")
@@ -17,18 +18,25 @@ def test_words(path):
             match = re.search(r"#([\w-]+)", line)
             anchor = "#" + match[1] if match else ""
             source = ""
+        if line.startswith("#### Q"):
+            source = line.removeprefix("#### ").split(" · ")[0].strip()
         if line.startswith("**来源："):
             source = line.removeprefix("**来源：").removesuffix("**")
         if line.startswith("| 单词或短语 |"):
             in_table = True
+            has_row_source = "| 来源 |" in line
             continue
         if not line.startswith("|"):
             in_table = False
         if in_table:
-            word, meaning, _ = line.strip().strip("|").split("|", 2)
-            word = word.strip()
-            if not re.fullmatch(r"[: -]+", word):
-                yield word, meaning.strip(), paper, " · ".join(filter(None, [passage, source])), path, anchor
+            cells = [cell.strip() for cell in line.strip().strip("|").split("|", 3)]
+            word, meaning = cells[:2]
+            if re.fullmatch(r"[: -]+", word):
+                continue
+            location = [passage, source]
+            if has_row_source:
+                location.append(cells[2])
+            yield word, meaning, paper, " · ".join(filter(None, location)), path, anchor
 
 
 def archived_words(path):

@@ -6,23 +6,13 @@
 
 ### 生词 { #p1-vocabulary }
 
-**来源：Q1–3 · 选项 D**
+#### Q1–3
 
-| 单词或短语 | 意思 | 对应原文句子 |
-| --- | --- | --- |
-| contemporary texts | 与约翰逊同时代的著作 | P6 · The work was immense; filling about eighty large notebooks (and without a library to hand), Johnson wrote the definitions of over 40,000 words, and illustrated their many meanings with some 114,000 quotations drawn from English writing on every subject, from the Elizabethans to **his own time**. |
-
-**来源：Q1–3 · 选项 F**
-
-| 单词或短语 | 意思 | 对应原文句子 |
-| --- | --- | --- |
-| ignore | 忽视，题中指未参考 | 选项 F · It **ignored** work done by previous dictionary writers. |
-
-**来源：原文 P6 · Q1–3 选项 F**
-
-| 单词或短语 | 意思 | 对应原文句子 |
-| --- | --- | --- |
-| draw on | 借鉴、利用 | P6 · Working to a deadline, he had to **draw on** the best of all previous dictionaries, and to make his work one of heroic synthesis. |
+| 单词或短语 | 意思 | 来源 | 对应句子 |
+| --- | --- | --- | --- |
+| contemporary texts | 与约翰逊同时代的著作 | 选项 D（对应原文 P6） | The work was immense; filling about eighty large notebooks (and without a library to hand), Johnson wrote the definitions of over 40,000 words, and illustrated their many meanings with some 114,000 quotations drawn from English writing on every subject, from the Elizabethans to **his own time**. |
+| ignore | 忽视，题中指未参考 | 选项 F | It **ignored** work done by previous dictionary writers. |
+| draw on | 借鉴、利用 | 原文 P6（对应选项 F） | Working to a deadline, he had to **draw on** the best of all previous dictionaries, and to make his work one of heroic synthesis. |
 
 ### Q1–3 · 定位与同义替换
 
