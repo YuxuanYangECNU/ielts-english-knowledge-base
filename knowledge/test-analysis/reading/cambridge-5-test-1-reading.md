@@ -6,11 +6,13 @@
 
 ### 生词 { #p1-vocabulary }
 
-**来源：Q1–3 · 选项 D**
+**来源：Q1–3 · 选项 D、F**
 
 | 单词或短语 | 意思 | 对应原文句子 |
 | --- | --- | --- |
 | contemporary texts | 与约翰逊同时代的著作 | P6 · The work was immense; filling about eighty large notebooks (and without a library to hand), Johnson wrote the definitions of over 40,000 words, and illustrated their many meanings with some 114,000 quotations drawn from English writing on every subject, from the Elizabethans to **his own time**. |
+| ignore（题干为 ignored） | 忽视，题中指未参考 | 选项 F · **ignored** work done by previous dictionary writers。原文对应 `draw on`。 |
+| draw on | 借鉴、利用 | P6 · Working to a deadline, he had to **draw on** the best of all previous dictionaries, and to make his work one of heroic synthesis. |
 
 ### Q1–3 · 定位与同义替换
 
@@ -26,6 +28,8 @@
 | H | originality | originality | P6 |
 
 **D**　引文从伊丽莎白时代跨到约翰逊自己的时代。**his own time** 能帮助定位，但原文没有说明同时代著作占多数，判断时还要看选项中的 **mainly**。
+
+**F**　`ignore` 是忽视、未参考，`draw on` 是借鉴、利用。原文说他借鉴了早期词典中的精华，与选项的说法相反。
 
 **G**　两种表达都指词义的细微差别。这里的 **shades** 借色调的深浅来形容意思的细微变化。
 
